@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Student Score Report</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 30px; background: #f4f6fb; color: #222; }
+  h1 { color: #1f3a93; } h2 { color: #34495e; margin-top: 30px; }
+  table { border-collapse: collapse; width: 80%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+  th { background: #1f3a93; color: #fff; padding: 10px; text-align: left; }
+  td { padding: 9px 10px; border-bottom: 1px solid #e1e5ee; }
+  tr:nth-child(even) { background: #f0f3fa; } tr:hover { background: #dde6ff; }
+  .pass { color: #1e8449; font-weight: bold; } .fail { color: #c0392b; font-weight: bold; }
+  .note { color: #666; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Student Score Report</h1>
+<p class="note">Records with Score &ge; 75 | Generated 20-Dec-2026 15:04</p>
+<p><b>Overall:</b> 12 students &bull; mean 73.12 &bull; min 39.5 &bull; max 95.0 (all 12 source records)</p>
+<h2>Filtered Records</h2>
+<table>
+<tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr>
+<tr><td>101</td><td>Aarav Sharma</td><td>CSE-AIML</td><td>88.5</td><td class='pass'>Pass</td></tr>
+<tr><td>102</td><td>Diya Patel</td><td>CSE-AIML</td><td>92.0</td><td class='pass'>Pass</td></tr>
+<tr><td>104</td><td>Ananya Singh</td><td>CSE</td><td>81.0</td><td class='pass'>Pass</td></tr>
+<tr><td>106</td><td>Ishita Gupta</td><td>ECE</td><td>76.5</td><td class='pass'>Pass</td></tr>
+<tr><td>108</td><td>Meera Nair</td><td>ME</td><td>79.0</td><td class='pass'>Pass</td></tr>
+<tr><td>110</td><td>Saanvi Das</td><td>CSE</td><td>95.0</td><td class='pass'>Pass</td></tr>
+<tr><td>112</td><td>Priya Mishra</td><td>ME</td><td>84.0</td><td class='pass'>Pass</td></tr>
+</table>
+<h2>Branch-wise Summary (all records)</h2>
+<table>
+<tr><th>Branch</th><th>Count</th><th>Mean</th><th>Min</th><th>Max</th></tr>
+<tr><td>CSE</td><td>3</td><td>81.17</td><td>67.5</td><td>95.0</td></tr>
+<tr><td>CSE-AIML</td><td>3</td><td>84.0</td><td>71.5</td><td>92.0</td></tr>
+<tr><td>ECE</td><td>3</td><td>58.0</td><td>39.5</td><td>76.5</td></tr>
+<tr><td>ME</td><td>3</td><td>69.33</td><td>45.0</td><td>84.0</td></tr>
+</table>
+</body>
+</html>

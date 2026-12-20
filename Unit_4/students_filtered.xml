@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students threshold="75.0" count="7">
+    <student id="101">
+        <name>Aarav Sharma</name>
+        <branch>CSE-AIML</branch>
+        <score>88.5</score>
+        <status>Pass</status>
+    </student>
+    <student id="102">
+        <name>Diya Patel</name>
+        <branch>CSE-AIML</branch>
+        <score>92.0</score>
+        <status>Pass</status>
+    </student>
+    <student id="104">
+        <name>Ananya Singh</name>
+        <branch>CSE</branch>
+        <score>81.0</score>
+        <status>Pass</status>
+    </student>
+    <student id="106">
+        <name>Ishita Gupta</name>
+        <branch>ECE</branch>
+        <score>76.5</score>
+        <status>Pass</status>
+    </student>
+    <student id="108">
+        <name>Meera Nair</name>
+        <branch>ME</branch>
+        <score>79.0</score>
+        <status>Pass</status>
+    </student>
+    <student id="110">
+        <name>Saanvi Das</name>
+        <branch>CSE</branch>
+        <score>95.0</score>
+        <status>Pass</status>
+    </student>
+    <student id="112">
+        <name>Priya Mishra</name>
+        <branch>ME</branch>
+        <score>84.0</score>
+        <status>Pass</status>
+    </student>
+</students>

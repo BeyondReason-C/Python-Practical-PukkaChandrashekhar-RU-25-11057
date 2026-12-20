@@ -1,0 +1,87 @@
+{
+    "generated_on": "2026-12-20 15:04:41",
+    "threshold": 75.0,
+    "overall_summary": {
+        "count": 12,
+        "mean": 73.12,
+        "min": 39.5,
+        "max": 95.0
+    },
+    "branch_summary": {
+        "CSE": {
+            "count": 3,
+            "mean": 81.17,
+            "min": 67.5,
+            "max": 95.0
+        },
+        "CSE-AIML": {
+            "count": 3,
+            "mean": 84.0,
+            "min": 71.5,
+            "max": 92.0
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 58.0,
+            "min": 39.5,
+            "max": 76.5
+        },
+        "ME": {
+            "count": 3,
+            "mean": 69.33,
+            "min": 45.0,
+            "max": 84.0
+        }
+    },
+    "records": [
+        {
+            "ID": 101,
+            "Name": "Aarav Sharma",
+            "Branch": "CSE-AIML",
+            "Score": 88.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": 102,
+            "Name": "Diya Patel",
+            "Branch": "CSE-AIML",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 104,
+            "Name": "Ananya Singh",
+            "Branch": "CSE",
+            "Score": 81.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 106,
+            "Name": "Ishita Gupta",
+            "Branch": "ECE",
+            "Score": 76.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": 108,
+            "Name": "Meera Nair",
+            "Branch": "ME",
+            "Score": 79.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 110,
+            "Name": "Saanvi Das",
+            "Branch": "CSE",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 112,
+            "Name": "Priya Mishra",
+            "Branch": "ME",
+            "Score": 84.0,
+            "Status": "Pass"
+        }
+    ]
+}
